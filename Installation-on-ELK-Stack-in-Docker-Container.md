@@ -25,7 +25,8 @@ Steps
 2. Define Docker Compose Services
 * Open docker-compose.yml and paste the following configuration:
 
-`version: '3.7'
+`
+version: '3.7'
 
 services:
   elasticsearch:

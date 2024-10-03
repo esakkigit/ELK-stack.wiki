@@ -24,9 +24,9 @@ Steps
 
 2. Define Docker Compose Services
 * Open docker-compose.yml and paste the following configuration:
-
+## docker-compose.yml
 `
-version: '3.7'
+[version: '3.7'
 
 services:
   elasticsearch:
@@ -69,7 +69,7 @@ services:
 networks:
   elk:
 `
-
+]
 ## Create a Logstash Configuration
 * Create a file named logstash.conf in your project directory:
 `touch logstash.conf
